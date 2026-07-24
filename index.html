@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Power-ups</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>SNAKE POWER-UPS</h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="label">SCORE</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">HIGH SCORE</span>
+                    <span id="highScore">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">LEVEL</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas"></canvas>
+            <div id="startScreen" class="overlay">
+                <h2>SNAKE POWER-UPS</h2>
+                <p>Use Arrow Keys to Move</p>
+                <p>Collect food to grow and earn points</p>
+                <p>Grab power-ups for special abilities!</p>
+                <button id="startBtn">START GAME</button>
+            </div>
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">PLAY AGAIN</button>
+            </div>
+        </div>
+        
+        <div class="powerup-info">
+            <div class="powerup-item">
+                <div class="icon shield"></div>
+                <span>Shield</span>
+            </div>
+            <div class="powerup-item">
+                <div class="icon double"></div>
+                <span>2X Points</span>
+            </div>
+            <div class="powerup-item">
+                <div class="icon shrink"></div>
+                <span>Shrink</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
